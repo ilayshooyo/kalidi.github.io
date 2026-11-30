@@ -143,11 +143,12 @@ main {
 }
 
 .highlight-cards {
+  width: 100%;
   max-width: 1100px;
   margin: -80px auto 0;
   padding: 0 5vw;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   gap: 24px;
 }
 
@@ -203,7 +204,7 @@ section {
 .about-grid,
 .professional-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   gap: 20px;
 }
 
@@ -270,5 +271,91 @@ section {
 
   .hero-content h1 {
     font-size: 2.4rem;
+  }
+}
+
+/* Publications */
+.pub-feature {
+  border-left: 4px solid var(--primary);
+}
+
+.pub-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.research-list article h3 {
+  margin-bottom: 8px;
+}
+
+.pub-list {
+  list-style: none;
+  display: grid;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.pub-list li {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.pub-list li:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.pub-list li > div {
+  min-width: 0;
+}
+
+.pub-year {
+  font-weight: 600;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.pub-list h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.pub-authors,
+.pub-venue {
+  font-size: 0.9rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.pub-venue a,
+.pub-more a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.pub-tag {
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--light);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+@media (max-width: 520px) {
+  .pub-list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
   }
 }
