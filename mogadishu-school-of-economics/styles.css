@@ -162,7 +162,7 @@ p { color: var(--muted); }
 
 /* Partners */
 .partner { text-align: center; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 2.2rem 1.5rem; box-shadow: var(--shadow); }
-.partner-icon { display: grid; place-items: center; width: 72px; height: 72px; margin: 0 auto 1.1rem; border-radius: 50%; background: var(--navy); color: var(--gold); font-size: 1.7rem; border: 3px solid var(--gold); }
+.partner-icon { display: grid; place-items: center; width: 104px; height: 104px; margin: 0 auto 1.1rem; border-radius: 50%; background: var(--navy); color: var(--gold); font-size: 2.2rem; border: 3px solid var(--gold); }
 .partner-note { text-align: center; margin-top: 2rem; }
 .partner-note a { color: var(--blue); font-weight: 600; }
 .section.alt .fellows-col { background: #fff; }
@@ -181,5 +181,5 @@ p { color: var(--muted); }
 @media (max-width: 560px) { .partners-grid { grid-template-columns: 1fr; } }
 
 /* Partner logos: shown when the image file exists, otherwise the icon is shown */
-.partner-logo { display: block; width: 96px; height: 96px; object-fit: contain; margin: 0 auto 1.1rem; }
+.partner-logo { display: block; width: 104px; height: 104px; object-fit: contain; margin: 0 auto 1.1rem; border-radius: 12px; }
 .partner-logo + .partner-icon { display: none; }
