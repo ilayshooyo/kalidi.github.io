@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Academic institutions">
+  <g fill="#0b2545">
+    <!-- mortarboard -->
+    <path d="M60 22 L102 38 L60 54 L18 38 Z"/>
+    <path d="M36 46 L36 64 C44 72 76 72 84 64 L84 46 L60 55 Z"/>
+    <!-- tassel -->
+    <rect x="27" y="40" width="3" height="20" rx="1.5"/>
+    <rect x="24.5" y="58" width="8" height="12" rx="4"/>
+  </g>
+  <!-- open book -->
+  <g fill="none" stroke="#0b2545" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 72 L12 92 C30 86 46 87 60 96 C74 87 90 86 108 92 L108 72"/>
+  </g>
+  <path d="M60 96 L60 80" stroke="#e0a526" stroke-width="3" stroke-linecap="round"/>
+</svg>
