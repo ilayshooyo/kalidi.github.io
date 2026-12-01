@@ -147,3 +147,15 @@ p { color: var(--muted); }
   .hero-inner { padding: 3.5rem 0; }
   .section { padding: 3.5rem 0; }
 }
+
+/* Fellows Program */
+.fellows { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.fellows-col { background: var(--bg-alt); border-top: 4px solid var(--gold); border-radius: var(--radius); padding: 1.8rem; }
+.fellows-col h3 { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1rem; }
+.fellows-col h3 i { color: var(--blue); }
+.ticks li { position: relative; padding-left: 1.6rem; margin-bottom: 0.7rem; color: var(--muted); }
+.ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+.fellows-cta { margin-top: 2rem; background: var(--navy); border-radius: var(--radius); padding: 2rem 2.2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+.fellows-cta h3 { color: #fff; font-size: 1.25rem; }
+.fellows-cta p { color: #c9d6ea; max-width: 560px; }
+@media (max-width: 900px) { .fellows { grid-template-columns: 1fr; } }
