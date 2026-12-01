@@ -88,8 +88,8 @@ p { color: var(--muted); }
 
 /* Grids & cards */
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-.program, .news { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem; box-shadow: var(--shadow); transition: transform .2s, border-color .2s; }
-.program:hover, .news:hover { transform: translateY(-4px); border-color: var(--blue); }
+.work-card, .news { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem; box-shadow: var(--shadow); transition: transform .2s, border-color .2s; }
+.work-card:hover, .news:hover { transform: translateY(-4px); border-color: var(--blue); }
 .card-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: #e6f0fc; color: var(--blue); font-size: 1.2rem; margin-bottom: 1rem; }
 .tag { display: inline-block; background: #e6f0fc; color: var(--blue); font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.7rem; border-radius: 999px; margin-bottom: 0.9rem; }
 .news time { display: block; color: var(--gold); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem; }
